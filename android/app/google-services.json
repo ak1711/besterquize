@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "715539202704",
+    "firebase_url": "https://bester-f3880-default-rtdb.firebaseio.com",
+    "project_id": "bester-f3880",
+    "storage_bucket": "bester-f3880.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:715539202704:android:58fc359bf61b8af4bace15",
+        "android_client_info": {
+          "package_name": "com.besterquiz.besterquizapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz2OMaOUFsK73rfkCPKrDu3JQqulUWmpM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

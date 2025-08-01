@@ -1,0 +1,649 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.besterquiz.besterquizapp"
+4    android:versionCode="22"
+5    android:versionName="1.0.23" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10    <!--
+11         The INTERNET permission is required for development. Specifically,
+12         the Flutter tool needs it to communicate with the running application
+13         to allow setting breakpoints, to provide hot reload, etc.
+14    -->
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:4:5-66
+15-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:4:22-64
+16    <uses-permission android:name="android.permission.VIBRATE" />
+16-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:3:5-65
+16-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:3:22-63
+17    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+17-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:5:5-79
+17-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:5:22-76
+18    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+18-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:6:5-81
+18-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:6:22-78
+19    <uses-permission android:name="android.permission.CAMERA" />
+19-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:7:5-64
+19-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:7:22-62
+20    <uses-permission
+20-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:8:5-79
+21        android:name="android.permission.READ_EXTERNAL_STORAGE"
+21-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:8:22-77
+22        android:maxSdkVersion="32" />
+22-->[:file_picker] /Users/manojkalya/Documents/bester_quiz_app/build/file_picker/intermediates/merged_manifest/debug/AndroidManifest.xml:11:9-35
+23    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+23-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:9:5-80
+23-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:9:22-78
+24
+25    <queries>
+25-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:12:5-25:15
+26        <intent>
+26-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:13:9-16:18
+27            <action android:name="android.intent.action.VIEW" />
+27-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:14:13-65
+27-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:14:21-62
+28
+29            <data android:scheme="https" />
+29-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:13-44
+29-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:19-41
+30        </intent>
+31        <intent>
+31-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:17:9-20:18
+32            <action android:name="android.intent.action.DIAL" />
+32-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:18:13-65
+32-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:18:21-62
+33
+34            <data android:scheme="tel" />
+34-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:13-44
+34-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:19-41
+35        </intent>
+36        <intent>
+36-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:21:9-24:18
+37            <action android:name="android.intent.action.SEND" />
+37-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:22:13-65
+37-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:22:21-62
+38
+39            <data android:mimeType="*/*" />
+39-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:13-44
+40        </intent>
+41        <intent>
+41-->[:file_picker] /Users/manojkalya/Documents/bester_quiz_app/build/file_picker/intermediates/merged_manifest/debug/AndroidManifest.xml:14:9-18:18
+42            <action android:name="android.intent.action.GET_CONTENT" />
+42-->[:file_picker] /Users/manojkalya/Documents/bester_quiz_app/build/file_picker/intermediates/merged_manifest/debug/AndroidManifest.xml:15:13-72
+42-->[:file_picker] /Users/manojkalya/Documents/bester_quiz_app/build/file_picker/intermediates/merged_manifest/debug/AndroidManifest.xml:15:21-69
+43
+44            <data android:mimeType="*/*" />
+44-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:13-44
+45        </intent>
+46    </queries>
+47
+48    <uses-permission android:name="android.permission.WAKE_LOCK" />
+48-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:10:5-68
+48-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:10:22-65
+49    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- Permissions options for the `notification` group -->
+49-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:11:5-79
+49-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:11:22-76
+50    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+50-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:13:5-77
+50-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:13:22-74
+51    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+51-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:26:5-82
+51-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:26:22-79
+52    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+52-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:25:5-79
+52-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:25:22-76
+53    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+53-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:26:5-88
+53-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:26:22-85
+54    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+54-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:27:5-82
+54-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:27:22-79
+55    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+55-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:26:5-110
+55-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:26:22-107
+56    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+56-->[com.google.android.recaptcha:recaptcha:18.4.0] /Users/manojkalya/.gradle/caches/transforms-3/dadfbb7a469e97fa64c11b3d9bdf33f1/transformed/jetified-recaptcha-18.4.0/AndroidManifest.xml:9:5-98
+56-->[com.google.android.recaptcha:recaptcha:18.4.0] /Users/manojkalya/.gradle/caches/transforms-3/dadfbb7a469e97fa64c11b3d9bdf33f1/transformed/jetified-recaptcha-18.4.0/AndroidManifest.xml:9:22-95
+57
+58    <permission
+58-->[androidx.core:core:1.13.1] /Users/manojkalya/.gradle/caches/transforms-3/982f6d9caf97f2eb8dcbfa08f9d5ec43/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+59        android:name="com.besterquiz.besterquizapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+59-->[androidx.core:core:1.13.1] /Users/manojkalya/.gradle/caches/transforms-3/982f6d9caf97f2eb8dcbfa08f9d5ec43/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+60        android:protectionLevel="signature" />
+60-->[androidx.core:core:1.13.1] /Users/manojkalya/.gradle/caches/transforms-3/982f6d9caf97f2eb8dcbfa08f9d5ec43/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+61
+62    <uses-permission android:name="com.besterquiz.besterquizapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+62-->[androidx.core:core:1.13.1] /Users/manojkalya/.gradle/caches/transforms-3/982f6d9caf97f2eb8dcbfa08f9d5ec43/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+62-->[androidx.core:core:1.13.1] /Users/manojkalya/.gradle/caches/transforms-3/982f6d9caf97f2eb8dcbfa08f9d5ec43/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+63
+64    <application
+65        android:name="android.app.Application"
+66        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+66-->[androidx.core:core:1.13.1] /Users/manojkalya/.gradle/caches/transforms-3/982f6d9caf97f2eb8dcbfa08f9d5ec43/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+67        android:debuggable="true"
+68        android:icon="@mipmap/ic_launcher"
+69        android:label="BesterAdmin" >
+70        <activity
+71            android:name="com.besterquiz.besterquizapp.MainActivity"
+72            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+73            android:enableOnBackInvokedCallback="true"
+74            android:exported="true"
+75            android:hardwareAccelerated="true"
+76            android:launchMode="singleTop"
+77            android:theme="@style/LaunchTheme"
+78            android:windowSoftInputMode="adjustResize" >
+79
+80            <!--
+81                 Specifies an Android theme to apply to this Activity as soon as
+82                 the Android process has started. This theme is visible to the user
+83                 while the Flutter UI initializes. After that, this theme continues
+84                 to determine the Window background behind the Flutter UI.
+85            -->
+86            <meta-data
+87                android:name="io.flutter.embedding.android.NormalTheme"
+88                android:resource="@style/NormalTheme" />
+89
+90            <intent-filter>
+91                <action android:name="android.intent.action.MAIN" />
+92
+93                <category android:name="android.intent.category.LAUNCHER" />
+94            </intent-filter>
+95            <intent-filter>
+96                <action android:name="FLUTTER_NOTIFICATION_CLICK" />
+97
+98                <category android:name="android.intent.category.DEFAULT" />
+98-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:38:17-76
+98-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:38:27-73
+99            </intent-filter>
+100            <intent-filter>
+101                <action android:name="android.intent.action.MAIN" />
+102
+103                <category android:name="android.intent.category.LAUNCHER" />
+104            </intent-filter>
+105        </activity>
+106
+107        <!--
+108             Don't delete the meta-data below.
+109             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+110        -->
+111        <meta-data
+112            android:name="flutterEmbedding"
+113            android:value="2" />
+114        <meta-data
+115            android:name="com.google.firebase.messaging.default_notification_channel_id"
+116            android:value="channel_id_2" />
+117        />
+118        <service
+118-->[:firebase_auth] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_auth/intermediates/merged_manifest/debug/AndroidManifest.xml:10:9-14:19
+119            android:name="com.google.firebase.components.ComponentDiscoveryService"
+119-->[:firebase_auth] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_auth/intermediates/merged_manifest/debug/AndroidManifest.xml:10:18-89
+120            android:directBootAware="true"
+120-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:32:13-43
+121            android:exported="false" >
+121-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:68:13-37
+122            <meta-data
+122-->[:firebase_auth] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_auth/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-13:85
+123                android:name="com.google.firebase.components:io.flutter.plugins.firebase.auth.FlutterFirebaseAuthRegistrar"
+123-->[:firebase_auth] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_auth/intermediates/merged_manifest/debug/AndroidManifest.xml:12:17-124
+124                android:value="com.google.firebase.components.ComponentRegistrar" />
+124-->[:firebase_auth] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_auth/intermediates/merged_manifest/debug/AndroidManifest.xml:13:17-82
+125            <meta-data
+125-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:38:13-40:85
+126                android:name="com.google.firebase.components:io.flutter.plugins.firebase.messaging.FlutterFirebaseAppRegistrar"
+126-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:39:17-128
+127                android:value="com.google.firebase.components.ComponentRegistrar" />
+127-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:40:17-82
+128            <meta-data
+128-->[:firebase_core] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_core/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-13:85
+129                android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
+129-->[:firebase_core] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_core/intermediates/merged_manifest/debug/AndroidManifest.xml:12:17-124
+130                android:value="com.google.firebase.components.ComponentRegistrar" />
+130-->[:firebase_core] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_core/intermediates/merged_manifest/debug/AndroidManifest.xml:13:17-82
+131            <meta-data
+131-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:69:13-71:85
+132                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+132-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:70:17-109
+133                android:value="com.google.firebase.components.ComponentRegistrar" />
+133-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:71:17-82
+134            <meta-data
+134-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:57:13-59:85
+135                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+135-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:58:17-122
+136                android:value="com.google.firebase.components.ComponentRegistrar" />
+136-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:59:17-82
+137            <meta-data
+137-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:60:13-62:85
+138                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+138-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:61:17-119
+139                android:value="com.google.firebase.components.ComponentRegistrar" />
+139-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:62:17-82
+140            <meta-data
+140-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:37:13-39:85
+141                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+141-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:38:17-139
+142                android:value="com.google.firebase.components.ComponentRegistrar" />
+142-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:39:17-82
+143            <meta-data
+143-->[com.google.firebase:firebase-installations:17.2.0] /Users/manojkalya/.gradle/caches/transforms-3/6728c42990282e1f0c7fd00492c55d41/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:15:13-17:85
+144                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+144-->[com.google.firebase:firebase-installations:17.2.0] /Users/manojkalya/.gradle/caches/transforms-3/6728c42990282e1f0c7fd00492c55d41/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:16:17-130
+145                android:value="com.google.firebase.components.ComponentRegistrar" />
+145-->[com.google.firebase:firebase-installations:17.2.0] /Users/manojkalya/.gradle/caches/transforms-3/6728c42990282e1f0c7fd00492c55d41/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:17:17-82
+146            <meta-data
+146-->[com.google.firebase:firebase-installations:17.2.0] /Users/manojkalya/.gradle/caches/transforms-3/6728c42990282e1f0c7fd00492c55d41/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:18:13-20:85
+147                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+147-->[com.google.firebase:firebase-installations:17.2.0] /Users/manojkalya/.gradle/caches/transforms-3/6728c42990282e1f0c7fd00492c55d41/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:19:17-127
+148                android:value="com.google.firebase.components.ComponentRegistrar" />
+148-->[com.google.firebase:firebase-installations:17.2.0] /Users/manojkalya/.gradle/caches/transforms-3/6728c42990282e1f0c7fd00492c55d41/transformed/jetified-firebase-installations-17.2.0/AndroidManifest.xml:20:17-82
+149            <meta-data
+149-->[com.google.firebase:firebase-common-ktx:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/31a19bfa42690e0d9ca44bd84edb8ca6/transformed/jetified-firebase-common-ktx-20.4.3/AndroidManifest.xml:12:13-14:85
+150                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+150-->[com.google.firebase:firebase-common-ktx:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/31a19bfa42690e0d9ca44bd84edb8ca6/transformed/jetified-firebase-common-ktx-20.4.3/AndroidManifest.xml:13:17-116
+151                android:value="com.google.firebase.components.ComponentRegistrar" />
+151-->[com.google.firebase:firebase-common-ktx:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/31a19bfa42690e0d9ca44bd84edb8ca6/transformed/jetified-firebase-common-ktx-20.4.3/AndroidManifest.xml:14:17-82
+152            <meta-data
+152-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:35:13-37:85
+153                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+153-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:36:17-109
+154                android:value="com.google.firebase.components.ComponentRegistrar" />
+154-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:37:17-82
+155            <meta-data
+155-->[com.google.firebase:firebase-datatransport:18.1.7] /Users/manojkalya/.gradle/caches/transforms-3/6569225f28d3eba94c700f0d016dbea9/transformed/jetified-firebase-datatransport-18.1.7/AndroidManifest.xml:27:13-29:85
+156                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+156-->[com.google.firebase:firebase-datatransport:18.1.7] /Users/manojkalya/.gradle/caches/transforms-3/6569225f28d3eba94c700f0d016dbea9/transformed/jetified-firebase-datatransport-18.1.7/AndroidManifest.xml:28:17-115
+157                android:value="com.google.firebase.components.ComponentRegistrar" />
+157-->[com.google.firebase:firebase-datatransport:18.1.7] /Users/manojkalya/.gradle/caches/transforms-3/6569225f28d3eba94c700f0d016dbea9/transformed/jetified-firebase-datatransport-18.1.7/AndroidManifest.xml:29:17-82
+158        </service>
+159        <service
+159-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:16:9-19:72
+160            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingBackgroundService"
+160-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:17:13-107
+161            android:exported="false"
+161-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:18:13-37
+162            android:permission="android.permission.BIND_JOB_SERVICE" />
+162-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:19:13-69
+163        <service
+163-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:20:9-26:19
+164            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingService"
+164-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:21:13-97
+165            android:exported="false" >
+165-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:22:13-37
+166            <intent-filter>
+166-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:23:13-25:29
+167                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+167-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:24:17-78
+167-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:24:25-75
+168            </intent-filter>
+169        </service>
+170
+171        <receiver
+171-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:28:9-35:20
+172            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingReceiver"
+172-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:29:13-98
+173            android:exported="true"
+173-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:30:13-36
+174            android:permission="com.google.android.c2dm.permission.SEND" >
+174-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:31:13-73
+175            <intent-filter>
+175-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:32:13-34:29
+176                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+176-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:33:17-81
+176-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:33:25-78
+177            </intent-filter>
+178        </receiver>
+179
+180        <provider
+180-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:43:9-47:38
+181            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingInitProvider"
+181-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:44:13-102
+182            android:authorities="com.besterquiz.besterquizapp.flutterfirebasemessaginginitprovider"
+182-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:45:13-88
+183            android:exported="false"
+183-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:46:13-37
+184            android:initOrder="99" />
+184-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:47:13-35
+185        <provider
+185-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:11:9-19:20
+186            android:name="io.flutter.plugins.imagepicker.ImagePickerFileProvider"
+186-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-82
+187            android:authorities="com.besterquiz.besterquizapp.flutter.image_provider"
+187-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:13:13-74
+188            android:exported="false"
+188-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-37
+189            android:grantUriPermissions="true" >
+189-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:15:13-47
+190            <meta-data
+190-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:16:13-18:75
+191                android:name="android.support.FILE_PROVIDER_PATHS"
+191-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:17:17-67
+192                android:resource="@xml/flutter_image_picker_file_paths" />
+192-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:18:17-72
+193        </provider> <!-- Trigger Google Play services to install the backported photo picker module. -->
+194        <service
+194-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:21:9-33:19
+195            android:name="com.google.android.gms.metadata.ModuleDependencies"
+195-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:22:13-78
+196            android:enabled="false"
+196-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:23:13-36
+197            android:exported="false" >
+197-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:24:13-37
+198            <intent-filter>
+198-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:26:13-28:29
+199                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES" />
+199-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:27:17-94
+199-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:27:25-91
+200            </intent-filter>
+201
+202            <meta-data
+202-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:30:13-32:36
+203                android:name="photopicker_activity:0:required"
+203-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:31:17-63
+204                android:value="" />
+204-->[:image_picker_android] /Users/manojkalya/Documents/bester_quiz_app/build/image_picker_android/intermediates/merged_manifest/debug/AndroidManifest.xml:32:17-33
+205        </service>
+206        <service
+206-->[:geolocator_android] /Users/manojkalya/Documents/bester_quiz_app/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:10:9-14:56
+207            android:name="com.baseflow.geolocator.GeolocatorLocationService"
+207-->[:geolocator_android] /Users/manojkalya/Documents/bester_quiz_app/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-77
+208            android:enabled="true"
+208-->[:geolocator_android] /Users/manojkalya/Documents/bester_quiz_app/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-35
+209            android:exported="false"
+209-->[:geolocator_android] /Users/manojkalya/Documents/bester_quiz_app/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:13:13-37
+210            android:foregroundServiceType="location" />
+210-->[:geolocator_android] /Users/manojkalya/Documents/bester_quiz_app/build/geolocator_android/intermediates/merged_manifest/debug/AndroidManifest.xml:14:13-53
+211
+212        <activity
+212-->[:url_launcher_android] /Users/manojkalya/Documents/bester_quiz_app/build/url_launcher_android/intermediates/merged_manifest/debug/AndroidManifest.xml:10:9-13:74
+213            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
+213-->[:url_launcher_android] /Users/manojkalya/Documents/bester_quiz_app/build/url_launcher_android/intermediates/merged_manifest/debug/AndroidManifest.xml:11:13-74
+214            android:exported="false"
+214-->[:url_launcher_android] /Users/manojkalya/Documents/bester_quiz_app/build/url_launcher_android/intermediates/merged_manifest/debug/AndroidManifest.xml:12:13-37
+215            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+215-->[:url_launcher_android] /Users/manojkalya/Documents/bester_quiz_app/build/url_launcher_android/intermediates/merged_manifest/debug/AndroidManifest.xml:13:13-71
+216        <activity
+216-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:29:9-46:20
+217            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+217-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:30:13-80
+218            android:excludeFromRecents="true"
+218-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:31:13-46
+219            android:exported="true"
+219-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:32:13-36
+220            android:launchMode="singleTask"
+220-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:33:13-44
+221            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+221-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:34:13-72
+222            <intent-filter>
+222-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:35:13-45:29
+223                <action android:name="android.intent.action.VIEW" />
+223-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:14:13-65
+223-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:14:21-62
+224
+225                <category android:name="android.intent.category.DEFAULT" />
+225-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:38:17-76
+225-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:38:27-73
+226                <category android:name="android.intent.category.BROWSABLE" />
+226-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:39:17-78
+226-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:39:27-75
+227
+228                <data
+228-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:13-44
+229                    android:host="firebase.auth"
+230                    android:path="/"
+231                    android:scheme="genericidp" />
+231-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:19-41
+232            </intent-filter>
+233        </activity>
+234        <activity
+234-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:47:9-64:20
+235            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+235-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:48:13-79
+236            android:excludeFromRecents="true"
+236-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:49:13-46
+237            android:exported="true"
+237-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:50:13-36
+238            android:launchMode="singleTask"
+238-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:51:13-44
+239            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+239-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:52:13-72
+240            <intent-filter>
+240-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:53:13-63:29
+241                <action android:name="android.intent.action.VIEW" />
+241-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:14:13-65
+241-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:14:21-62
+242
+243                <category android:name="android.intent.category.DEFAULT" />
+243-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:38:17-76
+243-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:38:27-73
+244                <category android:name="android.intent.category.BROWSABLE" />
+244-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:39:17-78
+244-->[com.google.firebase:firebase-auth:22.3.1] /Users/manojkalya/.gradle/caches/transforms-3/355ee4cff5c23a48f13d2fd09f929938/transformed/jetified-firebase-auth-22.3.1/AndroidManifest.xml:39:27-75
+245
+246                <data
+246-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:13-44
+247                    android:host="firebase.auth"
+248                    android:path="/"
+249                    android:scheme="recaptcha" />
+249-->/Users/manojkalya/Documents/bester_quiz_app/android/app/src/main/AndroidManifest.xml:15:19-41
+250            </intent-filter>
+251        </activity>
+252
+253        <receiver
+253-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:29:9-40:20
+254            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+254-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:30:13-78
+255            android:exported="true"
+255-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:31:13-36
+256            android:permission="com.google.android.c2dm.permission.SEND" >
+256-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:32:13-73
+257            <intent-filter>
+257-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:32:13-34:29
+258                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+258-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:33:17-81
+258-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:33:25-78
+259            </intent-filter>
+260
+261            <meta-data
+261-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:37:13-39:40
+262                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+262-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:38:17-92
+263                android:value="true" />
+263-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:39:17-37
+264        </receiver>
+265        <!--
+266             FirebaseMessagingService performs security checks at runtime,
+267             but set to not exported to explicitly avoid allowing another app to call it.
+268        -->
+269        <service
+269-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:46:9-53:19
+270            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+270-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:47:13-82
+271            android:directBootAware="true"
+271-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:48:13-43
+272            android:exported="false" >
+272-->[com.google.firebase:firebase-messaging:23.4.1] /Users/manojkalya/.gradle/caches/transforms-3/57b03c3aefc5d1ecd4735cbeda7730c8/transformed/jetified-firebase-messaging-23.4.1/AndroidManifest.xml:49:13-37
+273            <intent-filter android:priority="-500" >
+273-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:23:13-25:29
+274                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+274-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:24:17-78
+274-->[:firebase_messaging] /Users/manojkalya/Documents/bester_quiz_app/build/firebase_messaging/intermediates/merged_manifest/debug/AndroidManifest.xml:24:25-75
+275            </intent-filter>
+276        </service>
+277
+278        <property
+278-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:30:9-32:61
+279            android:name="android.adservices.AD_SERVICES_CONFIG"
+279-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:31:13-65
+280            android:resource="@xml/ga_ad_services_config" />
+280-->[com.google.android.gms:play-services-measurement-api:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/51dbb279c50350a227e2563dd5460d90/transformed/jetified-play-services-measurement-api-21.6.1/AndroidManifest.xml:32:13-58
+281
+282        <provider
+282-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:23:9-28:39
+283            android:name="com.google.firebase.provider.FirebaseInitProvider"
+283-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:24:13-77
+284            android:authorities="com.besterquiz.besterquizapp.firebaseinitprovider"
+284-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:25:13-72
+285            android:directBootAware="true"
+285-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:26:13-43
+286            android:exported="false"
+286-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:27:13-37
+287            android:initOrder="100" />
+287-->[com.google.firebase:firebase-common:20.4.3] /Users/manojkalya/.gradle/caches/transforms-3/eb77a32c031dbc9e04ff8e40a3bd1b9a/transformed/jetified-firebase-common-20.4.3/AndroidManifest.xml:28:13-36
+288
+289        <receiver
+289-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:29:9-33:20
+290            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+290-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:30:13-85
+291            android:enabled="true"
+291-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:31:13-35
+292            android:exported="false" >
+292-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:32:13-37
+293        </receiver>
+294
+295        <service
+295-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:35:9-38:40
+296            android:name="com.google.android.gms.measurement.AppMeasurementService"
+296-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:36:13-84
+297            android:enabled="true"
+297-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:37:13-35
+298            android:exported="false" />
+298-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:38:13-37
+299        <service
+299-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:39:9-43:72
+300            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+300-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:40:13-87
+301            android:enabled="true"
+301-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:41:13-35
+302            android:exported="false"
+302-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:42:13-37
+303            android:permission="android.permission.BIND_JOB_SERVICE" />
+303-->[com.google.android.gms:play-services-measurement:21.6.1] /Users/manojkalya/.gradle/caches/transforms-3/6d21617764a71f289e75637b07c628ed/transformed/jetified-play-services-measurement-21.6.1/AndroidManifest.xml:43:13-69
+304
+305        <activity
+305-->[com.google.android.gms:play-services-base:18.3.0] /Users/manojkalya/.gradle/caches/transforms-3/ace7dabced35f9201ee86ca598243fa5/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:9-22:45
+306            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+306-->[com.google.android.gms:play-services-base:18.3.0] /Users/manojkalya/.gradle/caches/transforms-3/ace7dabced35f9201ee86ca598243fa5/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:19-85
+307            android:exported="false"
+307-->[com.google.android.gms:play-services-base:18.3.0] /Users/manojkalya/.gradle/caches/transforms-3/ace7dabced35f9201ee86ca598243fa5/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:22:19-43
+308            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+308-->[com.google.android.gms:play-services-base:18.3.0] /Users/manojkalya/.gradle/caches/transforms-3/ace7dabced35f9201ee86ca598243fa5/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:21:19-78
+309
+310        <uses-library
+310-->[androidx.window:window:1.2.0] /Users/manojkalya/.gradle/caches/transforms-3/38ba1156e26f695603a04c7bf6d399d2/transformed/jetified-window-1.2.0/AndroidManifest.xml:23:9-25:40
+311            android:name="androidx.window.extensions"
+311-->[androidx.window:window:1.2.0] /Users/manojkalya/.gradle/caches/transforms-3/38ba1156e26f695603a04c7bf6d399d2/transformed/jetified-window-1.2.0/AndroidManifest.xml:24:13-54
+312            android:required="false" />
+312-->[androidx.window:window:1.2.0] /Users/manojkalya/.gradle/caches/transforms-3/38ba1156e26f695603a04c7bf6d399d2/transformed/jetified-window-1.2.0/AndroidManifest.xml:25:13-37
+313        <uses-library
+313-->[androidx.window:window:1.2.0] /Users/manojkalya/.gradle/caches/transforms-3/38ba1156e26f695603a04c7bf6d399d2/transformed/jetified-window-1.2.0/AndroidManifest.xml:26:9-28:40
+314            android:name="androidx.window.sidecar"
+314-->[androidx.window:window:1.2.0] /Users/manojkalya/.gradle/caches/transforms-3/38ba1156e26f695603a04c7bf6d399d2/transformed/jetified-window-1.2.0/AndroidManifest.xml:27:13-51
+315            android:required="false" />
+315-->[androidx.window:window:1.2.0] /Users/manojkalya/.gradle/caches/transforms-3/38ba1156e26f695603a04c7bf6d399d2/transformed/jetified-window-1.2.0/AndroidManifest.xml:28:13-37
+316        <uses-library
+316-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/manojkalya/.gradle/caches/transforms-3/52adcd17138795e953dbbbd3be2c64e3/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:23:9-25:40
+317            android:name="android.ext.adservices"
+317-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/manojkalya/.gradle/caches/transforms-3/52adcd17138795e953dbbbd3be2c64e3/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:24:13-50
+318            android:required="false" />
+318-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/manojkalya/.gradle/caches/transforms-3/52adcd17138795e953dbbbd3be2c64e3/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:25:13-37
+319
+320        <provider
+320-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/manojkalya/.gradle/caches/transforms-3/27362dd899a8e7d5581275344685a5cc/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+321            android:name="androidx.startup.InitializationProvider"
+321-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/manojkalya/.gradle/caches/transforms-3/27362dd899a8e7d5581275344685a5cc/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:25:13-67
+322            android:authorities="com.besterquiz.besterquizapp.androidx-startup"
+322-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/manojkalya/.gradle/caches/transforms-3/27362dd899a8e7d5581275344685a5cc/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:26:13-68
+323            android:exported="false" >
+323-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/manojkalya/.gradle/caches/transforms-3/27362dd899a8e7d5581275344685a5cc/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:27:13-37
+324            <meta-data
+324-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/manojkalya/.gradle/caches/transforms-3/27362dd899a8e7d5581275344685a5cc/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+325                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+325-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/manojkalya/.gradle/caches/transforms-3/27362dd899a8e7d5581275344685a5cc/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+326                android:value="androidx.startup" />
+326-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/manojkalya/.gradle/caches/transforms-3/27362dd899a8e7d5581275344685a5cc/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+327            <meta-data
+327-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+328                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+328-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+329                android:value="androidx.startup" />
+329-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+330        </provider>
+331
+332        <meta-data
+332-->[com.google.android.gms:play-services-basement:18.3.0] /Users/manojkalya/.gradle/caches/transforms-3/1d77d0653a790a6c8726a2f434706e04/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:21:9-23:69
+333            android:name="com.google.android.gms.version"
+333-->[com.google.android.gms:play-services-basement:18.3.0] /Users/manojkalya/.gradle/caches/transforms-3/1d77d0653a790a6c8726a2f434706e04/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:22:13-58
+334            android:value="@integer/google_play_services_version" />
+334-->[com.google.android.gms:play-services-basement:18.3.0] /Users/manojkalya/.gradle/caches/transforms-3/1d77d0653a790a6c8726a2f434706e04/transformed/jetified-play-services-basement-18.3.0/AndroidManifest.xml:23:13-66
+335
+336        <receiver
+336-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+337            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+337-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+338            android:directBootAware="false"
+338-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+339            android:enabled="true"
+339-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+340            android:exported="true"
+340-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+341            android:permission="android.permission.DUMP" >
+341-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+342            <intent-filter>
+342-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+343                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+343-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+343-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+344            </intent-filter>
+345            <intent-filter>
+345-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+346                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+346-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+346-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+347            </intent-filter>
+348            <intent-filter>
+348-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+349                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+349-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+349-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+350            </intent-filter>
+351            <intent-filter>
+351-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+352                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+352-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+352-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/manojkalya/.gradle/caches/transforms-3/248067af768e0467e648b46d20d85c70/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+353            </intent-filter>
+354        </receiver>
+355
+356        <service
+356-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/d9b904c8078a0ff7aa565d9e72e8e08c/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:28:9-34:19
+357            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+357-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/d9b904c8078a0ff7aa565d9e72e8e08c/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:29:13-103
+358            android:exported="false" >
+358-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/d9b904c8078a0ff7aa565d9e72e8e08c/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:30:13-37
+359            <meta-data
+359-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/d9b904c8078a0ff7aa565d9e72e8e08c/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:31:13-33:39
+360                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+360-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/d9b904c8078a0ff7aa565d9e72e8e08c/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:32:17-94
+361                android:value="cct" />
+361-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/d9b904c8078a0ff7aa565d9e72e8e08c/transformed/jetified-transport-backend-cct-3.1.8/AndroidManifest.xml:33:17-36
+362        </service>
+363        <service
+363-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/18c91f018f9ca8a98da9062a92f2d1bc/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:26:9-30:19
+364            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+364-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/18c91f018f9ca8a98da9062a92f2d1bc/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:27:13-117
+365            android:exported="false"
+365-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/18c91f018f9ca8a98da9062a92f2d1bc/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:28:13-37
+366            android:permission="android.permission.BIND_JOB_SERVICE" >
+366-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/18c91f018f9ca8a98da9062a92f2d1bc/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:29:13-69
+367        </service>
+368
+369        <receiver
+369-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/18c91f018f9ca8a98da9062a92f2d1bc/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:32:9-34:40
+370            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+370-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/18c91f018f9ca8a98da9062a92f2d1bc/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:33:13-132
+371            android:exported="false" />
+371-->[com.google.android.datatransport:transport-runtime:3.1.8] /Users/manojkalya/.gradle/caches/transforms-3/18c91f018f9ca8a98da9062a92f2d1bc/transformed/jetified-transport-runtime-3.1.8/AndroidManifest.xml:34:13-37
+372    </application>
+373
+374</manifest>
